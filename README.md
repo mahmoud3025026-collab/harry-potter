@@ -19,8 +19,9 @@ Create a website about Harry Potter for the Hack Club Vibes Workshop. Give it a 
 ## Features
 
 - Welcome Banner: Added a welcome message at the top of the website.
-
 - Film Hover Effects: Added hover animations that highlight movie titles when visitors move their cursor over them.
+- Back to Top Button: Added a floating button that takes visitors back to the top of the page.
 
-- Back-to-Top Button: Added a floating button that takes visitors back to the top of the page.
+### 1 Extra feature
 
+- Scroll Reveal Animation: Added a smooth animation that makes website sections fade in and slide upward as visitors scroll down the page.
