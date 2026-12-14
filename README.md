@@ -2,17 +2,25 @@
 
 A small Harry Potter fan website made for the Hack Club Vibes Workshop.
 
-The site is built with plain HTML and CSS. It has a dark look with warm gold details, serif headings, and large background photos to give it a more atmospheric feel.
+The prompt given to make this website:
 
-## What's inside
+```
+Create a website about Harry Potter for the Hack Club Vibes Workshop. Give it a dark and aesthetic style, and add some information and pictures about the series. Use fonts that match the magical theme, with bold and attractive titles. Keep the HTML and CSS in separate files and make the code easy to edit.
+```
 
-- `index.html` — the page content and layout
-- `style.css` — colors, fonts, spacing, backgrounds, and responsive styles
+## Edits
 
-## Making changes
+- Changed the main hero title from "Some stories are magic" to "Welcome to Hogwarts."
+- Changed the website's main colors from dark green and gold to midnight blue and purple.
+- Changed the heading font from Cinzel to Cormorant Garamond.
+- Replaced the hero background image with another Harry Potter-themed image.
+- Changed the Four Houses section background color to dark purple.
 
-Most of the content is in `index.html`. You can edit the headings, paragraphs, film list, and navigation links there.
+## Features
 
-The design is controlled from `style.css`. At the top of that file, the `:root` section contains the main colors and font settings. The image URLs are also in the CSS, so you can replace them with other photos whenever you want.
+- Welcome Banner: Added a welcome message at the top of the website.
 
-The layout adjusts for smaller screens, so it should work on phones as well as desktop.
+- Film Hover Effects: Added hover animations that highlight movie titles when visitors move their cursor over them.
+
+- Back-to-Top Button: Added a floating button that takes visitors back to the top of the page.
+

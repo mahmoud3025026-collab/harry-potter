@@ -192,6 +192,17 @@ h2 { font: 600 clamp(34px, 4.4vw, 57px)/1.2 var(--display); letter-spacing: -1.5
     transform: translateY(-5px);
 }
 
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
 @media (max-width: 850px) {
   .site-header { padding: 0 5%; }
   .main-nav { gap: 16px; }

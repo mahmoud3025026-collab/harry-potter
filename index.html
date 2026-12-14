@@ -67,7 +67,7 @@
       </div>
     </section>
 
-    <section class="houses-section" id="houses">
+    <section class="houses-section reveal" id="houses">
       <div class="section-wrap">
         <div class="section-label light-label"><span>02</span> FIND YOUR PLACE</div>
         <div class="section-heading">
@@ -118,7 +118,7 @@
       </div>
     </section>
 
-    <section class="films-section section-wrap" id="films">
+    <section class="films-section section-wrap reveal" id="films">
       <div class="section-label"><span>03</span> THE JOURNEY</div>
       <div class="section-heading">
         <div>
@@ -152,7 +152,7 @@
       </div>
     </section>
 
-    <section class="magic-section" id="magic">
+    <section class="magic-section reveal" id="magic">
       <div class="magic-bg"></div>
       <div class="magic-inner section-wrap">
         <div class="section-label light-label"><span>04</span> THE DETAILS</div>
@@ -166,7 +166,7 @@
       </div>
     </section>
 
-    <section class="discover section-wrap" id="discover">
+    <section class="discover section-wrap reveal" id="discover">
       <div class="discover-copy">
         <p class="kicker">Your invitation awaits</p>
         <h2>The magic is<br>still <em>out there.</em></h2>
@@ -183,5 +183,21 @@
     <span class="footer-note">MADE FOR HACK CLUB VIBES · 2026</span>
   </footer>
   <a href="#home" class="back-to-top">⬆️</a>
+  <script>
+    const elements = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('active');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, {
+        threshold: 0.15
+    });
+    elements.forEach((element) => {
+        observer.observe(element);
+    });
+  </script>
 </body>
 </html>
