@@ -148,6 +148,50 @@ h2 { font: 600 clamp(34px, 4.4vw, 57px)/1.2 var(--display); letter-spacing: -1.5
 .site-footer p { color: var(--muted); font-size: 10px; margin: 0; }
 .footer-note { color: #77766f; font: 9px var(--display); letter-spacing: 1.5px; }
 
+.a-welcome-text {
+    margin-top: 80px;
+    background: var(--gold-light);
+    color: black;
+    text-align: center;
+    padding: 12px;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.film-list div {
+    transition: 0.3s ease;
+    padding-left: 5px;
+}
+
+.film-list div:hover {
+    background: rgba(199, 166, 106, 0.1);
+    padding-left: 12px;
+}
+
+.film-list div:hover p {
+    color: var(--gold-light);
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    background: var(--gold-light);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    font-size: 24px;
+    z-index: 20;
+}
+
+.back-to-top:hover {
+    background: #e4c991;
+    transform: translateY(-5px);
+}
+
 @media (max-width: 850px) {
   .site-header { padding: 0 5%; }
   .main-nav { gap: 16px; }
